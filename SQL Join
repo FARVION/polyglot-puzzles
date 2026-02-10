@@ -1,0 +1,14 @@
+Q:
+For every match involving 'POL', show the matchid, date and the number of goals scored.
+
+code:
+select matchid,mdate,count(gtime) from goal join game on (id=matchid) 
+where (team1='pol') or (team2='pol')
+group by matchid,mdate
+
+A:
+
+matchid	mdate	count(gtime)
+1001	8 June 2012	2
+1004	12 June 2012	2
+1005	16 June 2012	1
