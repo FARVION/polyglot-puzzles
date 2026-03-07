@@ -1,0 +1,11 @@
+#String Upper and Lowercase Converter
+s=input()
+u=s.upper()
+l=s.lower()
+i=0
+while i<len(s):
+  if s[i]==u[i]:
+    print(l[i])
+  else:
+    print(u[i])
+  i+=1
